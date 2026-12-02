@@ -2410,5 +2410,14 @@
     "class": "Warrior",
     "avatar_url": "https://api.dicebear.com/9.x/big-smile/svg?seed=Liliana",
     "last_updated": 1796192463085
+  },
+  {
+    "username": "22Rocky22",
+    "xp": 750,
+    "level": 7,
+    "title": "Rookie",
+    "class": "Warrior",
+    "avatar_url": "https://api.dicebear.com/9.x/bottts/svg?seed=Unit01&backgroundColor=c0aede",
+    "last_updated": 1796193962154
   }
 ]
