@@ -2401,5 +2401,14 @@
     "class": "Warrior",
     "avatar_url": "https://api.dicebear.com/9.x/big-ears/svg?seed=Avery",
     "last_updated": 1796175694852
+  },
+  {
+    "username": "maniesh",
+    "xp": 1340,
+    "level": 10,
+    "title": "Rookie",
+    "class": "Warrior",
+    "avatar_url": "https://api.dicebear.com/9.x/big-smile/svg?seed=Liliana",
+    "last_updated": 1796192463085
   }
 ]
