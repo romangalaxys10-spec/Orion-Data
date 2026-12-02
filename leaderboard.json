@@ -2392,5 +2392,14 @@
     "class": "Warrior",
     "avatar_url": "https://api.dicebear.com/9.x/bottts/svg?seed=Unit01&backgroundColor=c0aede",
     "last_updated": 1796124619565
+  },
+  {
+    "username": "Zoldi3r",
+    "xp": 860,
+    "level": 8,
+    "title": "Rookie",
+    "class": "Warrior",
+    "avatar_url": "https://api.dicebear.com/9.x/big-ears/svg?seed=Avery",
+    "last_updated": 1796175694852
   }
 ]
